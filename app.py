@@ -33,6 +33,6 @@ if img_file is not None:
     preds = model.predict(img_array)
     result = decode_predictions(preds, top=3)[0]
 
-    st.subheader("Detection Results:")
-    for label, name, confidence in result:
-        st.write(f"✅ **{name}** — {confidence*100:.2f}%")
+    st.subheader("✅ Detection Results:")
+    for _, name, confidence in result:
+        st.write(f"**{name}** — {confidence*100:.2f}%")
